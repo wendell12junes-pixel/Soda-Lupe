@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Soda Lupe</title>
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#f4f4f4;
+}
+
+header{
+background:#2e7d32;
+color:white;
+text-align:center;
+padding:30px;
+}
+
+nav{
+background:#1b5e20;
+text-align:center;
+padding:10px;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.hero{
+background:url("https://images.unsplash.com/photo-1555939594-58d7cb561ad1") center/cover;
+height:300px;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+font-size:35px;
+font-weight:bold;
+}
+
+.container{
+padding:40px;
+max-width:1000px;
+margin:auto;
+}
+
+.menu{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+padding:20px;
+text-align:center;
+}
+
+.card h3{
+margin-top:0;
+}
+
+.contacto{
+background:#2e7d32;
+color:white;
+padding:30px;
+text-align:center;
+}
+
+.boton{
+background:#25d366;
+color:white;
+padding:15px 25px;
+display:inline-block;
+margin-top:10px;
+text-decoration:none;
+border-radius:8px;
+font-weight:bold;
+}
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:15px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Soda Lupe</h1>
+<p>Comida casera deliciosa en Cariari</p>
+</header>
+
+<nav>
+<a href="#">Inicio</a>
+<a href="#menu">Menú</a>
+<a href="#contacto">Contacto</a>
+</nav>
+
+<div class="hero">
+Bienvenido a Soda Lupe
+</div>
+
+<div class="container">
+
+<h2>Sobre Nosotros</h2>
+<p>
+En Soda Lupe ofrecemos comida casera tradicional costarricense.
+Desayunos, casados, café y bebidas en un ambiente familiar.
+</p>
+
+<h2 id="menu">Nuestro Menú</h2>
+
+<div class="menu">
+
+<div class="card">
+<h3>Casado</h3>
+<p>Arroz, frijoles, ensalada y carne.</p>
+</div>
+
+<div class="card">
+<h3>Desayuno Típico</h3>
+<p>Gallo pinto, huevo, plátano y café.</p>
+</div>
+
+<div class="card">
+<h3>Café</h3>
+<p>Café caliente recién preparado.</p>
+</div>
+
+<div class="card">
+<h3>Bebidas Naturales</h3>
+<p>Refrescos naturales del día.</p>
+</div>
+
+</div>
+
+</div>
+
+<div class="contacto" id="contacto">
+
+<h2>Contacto</h2>
+
+<p>📍 Cariari Limón Tortuguero</p>
+<p>📞 8505-5449</p>
+
+<a class="boton" href="https://wa.me/50685055449">
+Escribir por WhatsApp
+</a>
+
+</div>
+
+<footer>
+© 2026 Soda Lupe
+</footer>
+
+</body>
+</html>
